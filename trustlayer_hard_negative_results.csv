@@ -1,0 +1,5 @@
+scenario,sessions,predicted_fraud,false_positive_rate,avg_risk,false_positive_rate_pct
+legit_new_recipient,33,1,0.030303030303030304,0.046263628,3.0303030303030303
+legit_large_purchase,17,0,0.0,0.004535629,0.0
+legit_late_night,13,0,0.0,0.020216404,0.0
+legit_support_call,15,0,0.0,0.019999744,0.0

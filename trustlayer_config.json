@@ -1,0 +1,43 @@
+{
+  "random_state": 42,
+  "best_threshold": 0.3999999999999998,
+  "scale_pos_weight": 6.582441113490364,
+  "transaction_features": [
+    "avg_transaction_amount",
+    "usual_transaction_hour",
+    "transaction_amount",
+    "merchant_category",
+    "is_new_recipient"
+  ],
+  "behaviour_features": [
+    "amount_deviation",
+    "transaction_hour",
+    "hour_deviation"
+  ],
+  "session_features": [
+    "session_duration_min",
+    "call_active",
+    "call_duration_min",
+    "screen_share_active",
+    "remote_access_active"
+  ],
+  "interaction_features": [
+    "otp_delay_sec"
+  ],
+  "all_features": [
+    "avg_transaction_amount",
+    "usual_transaction_hour",
+    "transaction_amount",
+    "merchant_category",
+    "is_new_recipient",
+    "amount_deviation",
+    "transaction_hour",
+    "hour_deviation",
+    "session_duration_min",
+    "call_active",
+    "call_duration_min",
+    "screen_share_active",
+    "remote_access_active",
+    "otp_delay_sec"
+  ]
+}
